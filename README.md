@@ -20,11 +20,3 @@ This Python script monitors stock price changes and sends news updates via SMS w
 - News API
 
 ---
-
-## Setup Instructions
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/stock-news-alert.git
-cd stock-news-alert
